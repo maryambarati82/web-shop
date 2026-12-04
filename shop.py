@@ -24,3 +24,6 @@ def add_tax(price, rate=0.15):
 
 def apply_coupon(price, discount=5):
     return price - discount
+
+def sort_by_price(products):
+    return sorted(products, key=lambda p: p.price)
