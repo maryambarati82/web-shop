@@ -22,5 +22,5 @@ def apply_discount(price, percent):
 def add_tax(price, rate=0.2):
     return price * (1 + rate)
 
-def apply_coupon(price):
-    return price - 5
+def apply_coupon(price, discount=5):
+    return price - discount
