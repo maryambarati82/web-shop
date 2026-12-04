@@ -27,3 +27,6 @@ def apply_coupon(price, discount=5):
 
 def sort_by_price(products):
     return sorted(products, key=lambda p: p.price)
+
+def in_stock(stock, sku):
+    return stock.get(sku, 0) > 0
